@@ -1,987 +1,1046 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <!-- ==== CSS Files ==== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Subham Das · Java Back-End Engineer</title>
+    <meta name="description"
+        content="Subham Das is a Java back-end engineer in Kolkata. Spring Boot, microservices, Kafka, Redis, PostgreSQL and Google Cloud Run. Software Engineer at Bitpastel.">
+    <meta name="author" content="Subham Das">
+    <meta name="theme-color" content="#0f0e0c">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Subham Das · Java Back-End Engineer">
+    <meta property="og:description"
+        content="Spring Boot back ends, microservices and the GCP infrastructure they run on. Software Engineer at Bitpastel, Kolkata.">
+    <meta property="og:image" content="https://subhamdas12.github.io/Portfolio/images/subhamdas-1200.jpg">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6a26'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='30' letter-spacing='-2' fill='%23140c06'%3Esd%3C/text%3E%3C/svg%3E">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem("sd-theme");
+                if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+            } catch (e) { }
+            document.documentElement.classList.add("js");
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=JetBrains+Mono:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="./CSS/style.css">
-    <link rel="stylesheet" href="./CSS/skins/color-1.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <!-- Style switcher -->
-    <link rel="stylesheet" href="./CSS/skins/color-1.css" class="alternate-style" title="color-1" disabled>
-    <link rel="stylesheet" href="./CSS/skins/color-2.css" class="alternate-style" title="color-2" disabled>
-    <link rel="stylesheet" href="./CSS/skins/color-3.css" class="alternate-style" title="color-3" disabled>
-    <link rel="stylesheet" href="./CSS/skins/color-4.css" class="alternate-style" title="color-4" disabled>
-    <link rel="stylesheet" href="./CSS/skins/color-5.css" class="alternate-style" title="color-5" disabled>
-    <link rel="stylesheet" href="./CSS/style-switcher.css">
 </head>
 
 <body>
-    <!-- main container start -->
-    <div class="main-container">
-        <div class="aside">
-            <div class="logo">
-                <a href="#"><span>M</span>enu</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <!-- ============================== NAV ============================== -->
+    <header class="site-nav" id="site-nav">
+        <div class="wrap nav-inner">
+            <a class="brand" href="#top" aria-label="Subham Das, back to top">
+                <span class="brand-mark" aria-hidden="true">sd</span>
+                <span class="brand-text">Subham Das<small>Java back-end engineer</small></span>
+            </a>
+
+            <nav class="nav-links" aria-label="Sections">
+                <a href="#profile"><sup>01</sup>About</a>
+                <a href="#experience"><sup>02</sup>Experience</a>
+                <a href="#work"><sup>03</sup>Work</a>
+                <a href="#stack"><sup>04</sup>Stack</a>
+                <a href="#contact"><sup>05</sup>Contact</a>
+            </nav>
+
+            <div class="nav-tools">
+                <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+                    <span class="theme-icon" aria-hidden="true"></span>
+                </button>
+                <a class="btn btn--small" href="./Subham_Das_Resume_Java.pdf" target="_blank" rel="noopener">Résumé <span
+                        class="arrow" aria-hidden="true">↗</span></a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"
+                    aria-label="Open menu"><span></span><span></span></button>
             </div>
-            <div class="nav-toggler">
-                <span></span>
-            </div>
-            <ul class="nav">
-                <li><a href="#home" class="active"><i class="fa fa-home"></i>Home</a></li>
-                <li><a href="#about"><i class="fa fa-user"></i>About</a></li>
-                <li><a href="#services"><i class="fa fa-list"></i>Services</a></li>
-                <li><a href="#certificate"><i class="fa fa-certificate"></i>Certificate</a></li>
-                <li><a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a></li>
-                <li><a href="#contact"><i class="fa fa-comments"></i>Contact</a></li>
-            </ul>
         </div>
-        <div class="main-content">
-            <!-- Home section -->
-            <section class="home active section" id="home">
-                <div class="container">
-                    <div class="row">
-                        <div class="home-info padd-15">
-                            <h3 class="hello">Hello , My name is <span class="name">Subham Das</span></h3>
-                            <h3 class="my-profession">I'm a <span class="typing">Web developer</span> </h3>
-                            <p>
+    </header>
 
-                                I am a Computer Science graduate with hands-on experience in Java and Node.js for
-                                backend development. I've built React.js and React Native applications and developed
-                                backend systems—both monolithic and microservices—using Spring Boot and Node.js. I
-                                thrive in fast-paced startup environments, contributing to innovative solutions. My
-                                expertise includes React.js, Node.js, Spring Boot, MongoDB, PostgreSQL, MySQL, and
-                                Neo4j. Currently, I’m enhancing my full-stack skills, focusing on complex backend
-                                systems and modern front-end technologies. I am actively seeking full-stack roles
-                                to apply my knowledge, collaborate, and build scalable applications.
-                            </p>
-                            <a href="./SubhamDasJava.pdf" target="_blank" class="btn">Download CV</a>
-
-                        </div>
-                        <div class="home-img padd-15">
-                            <img src="./images/subhamdas.jpg" alt="">
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- About me  -->
-            <section class="about section" id="about">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>About me</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="about-content padd-15">
-                            <div class="row">
-                                <div class="about-text padd-15">
-                                    <h3>I'm Subham Das and I am a <span>Software Engineer</span> </h3>
-                                    <p> Hey, I'm Subham Das, a B.Tech grad from Siksha O Anusandhan University in
-                                        Computer Science. I've interned at Highradius as a web developer, The
-                                        Entrepreneurship Network as an associate Android developer, and The Affordable
-                                        Organic Store as a CEO assistant intern. I've tackled over 200 problems on
-                                        GeeksforGeeks, 150 on Coding Ninja, and 80 on LeetCode, sharpening my
-                                        problem-solving skills along the way.</p>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="personal-info padd-15">
-                                    <div class="row">
-                                        <div class="info-item padd-15">
-                                            <p>Birthday:<span>17 nov 2000</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Age : <span>23</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Linkedin : <a href="https://www.linkedin.com/in/subham-das-a46978266/"
-                                                    target="_blank">
-
-                                                    subham-das-a46978266
-                                                </a>
-                                            </p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Email : <span>subham.das.81670@gmail.com</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Degree : <span>Computer Science Engineering</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Phone : <span>+91 81670 32207</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>City : <span>Siliguri</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>GeeksforGeeks : <a
-                                                    href="https://auth.geeksforgeeks.org/user/subhamdam38m"
-                                                    target="_blank">
-
-                                                    subhamdam38m
-                                                </a>
-                                            </p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>CodingNinjas : <a
-                                                    href="https://www.naukri.com/code360/profile/SubhamDas12"
-                                                    target="_blank">
-
-                                                    SubhamDas12
-                                                </a>
-                                            </p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Leetcode : <a href="https://leetcode.com/user3609Oh/" target="_blank">
-
-                                                    user3609Oh
-                                                </a>
-                                            </p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Youtube :
-                                                <hr>Blockchain
-                                                century:<a
-                                                    href="https://www.youtube.com/channel/UCN13-8LHlEDe1Chn53ltk9g"
-                                                    target="_blank">
-                                                    https://www.youtube.com/channel/UCN13-8LHlEDe1Chn53ltk9g</a>
-
-                                            </p>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="buttons padd-15">
-
-                                            <a href="#contact" data-section-index="1" class="btn hire-me">Hire me</a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="skills padd-15">
-                                    <div class="row">
-                                        <div class="skill-item padd-15">
-                                            <h5>Blockchain Application Development</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 86%;">
-                                                    <div class="skill-percent">86%</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>Website Development Frontend</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 76%;">
-                                                    <div class="skill-percent">76%</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>MERN</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 76%;">
-                                                    <div class="skill-percent">76%</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>Android development</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 66%;">
-                                                    <div class="skill-percent">66%</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <!-- Education section end -->
-                                <div class="education padd-15">
-                                    <h3 class="title">Education</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2019-2023
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelors in technology , Computer
-                                                        Science Engineering</h4>
-                                                    <p class="timeline-text">ITER , SOA University . Cgpa:7.53
-                                                        <br /><br />
-                                                    </p>
-                                                </div>
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2019
-                                                    </h3>
-                                                    <h4 class="timeline-title"> 12th CBSE Board</h4>
-                                                    <p class="timeline-text">Kendriya Vidyalaya Sevoke Road , Class 12
-                                                        board percentage : 55% aggregated
-                                                        <br /><br />
-                                                    </p>
-                                                </div>
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2017
-                                                    </h3>
-                                                    <h4 class="timeline-title">10th CBSE Board</h4>
-                                                    <p class="timeline-text">Kendriya Vidyalaya Sevoke Road , Class 10
-                                                        board percentage : 64% aggregated
-                                                        <br /><br />
-                                                    </p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Education section end -->
-                                <!-- Experience section start -->
-                                <div class="experience padd-15">
-                                    <h3 class="title">Experience</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> August-2023 to Current
-                                                    </h3>
-                                                    <h4 class="timeline-title">Software Developer, Cogzin Technologies
-                                                    </h4>
-                                                    <p class="timeline-text">
-                                                        Worked on developing web and mobile applications using React.js
-                                                        and React Native for frontend, and Spring Boot and Node.js for
-                                                        backend services.
-                                                        Designed and managed databases including SQL, MongoDB, and
-                                                        PostgreSQL.
-                                                        Implemented unit testing and integration testing to ensure
-                                                        application reliability.
-                                                        Deployed applications using cloud platforms like Google Cloud
-                                                        and AWS.
-                                                    </p>
-                                                </div>
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> May-2023 to July-2023
-                                                    </h3>
-                                                    <h4 class="timeline-title">Software Developer Trainee, Cogzin
-                                                        Technologies</h4>
-                                                    <p class="timeline-text">
-                                                        Gained hands-on experience in developing web and mobile
-                                                        applications using React.js and React Native for frontend, and
-                                                        Spring Boot and Node.js for backend services.
-                                                        Assisted in designing and managing databases including SQL,
-                                                        MongoDB, and PostgreSQL.
-                                                        Learned and contributed to unit testing and integration testing
-                                                        for application reliability.
-                                                        Supported deployment processes using cloud platforms like Google
-                                                        Cloud and AWS.
-                                                    </p>
-                                                </div>
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> Feb-2023 to Mar-2023
-                                                    </h3>
-                                                    <h4 class="timeline-title">CEO Assistant Intern, The Affordable
-                                                        Organic Store</h4>
-                                                    <p class="timeline-text">Responsible for SEO optimizations and
-                                                        various management-related tasks such as team handling.</p>
-                                                </div>
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> Feb-2023 to Apr-2023
-                                                    </h3>
-                                                    <h4 class="timeline-title">Internshala Training</h4>
-                                                    <p class="timeline-text">The training consisted of Introduction to
-                                                        Blockchain, Key Concepts of Blockchain, Forming your own
-                                                        Blockchain Solution & Top Blockchain Solutions, Hyperledger
-                                                        Fabric, Hyperledger Composer, Capstone Project,
-                                                        and Training Project modules.</p>
-                                                </div>
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> Jan-2022 to Apr-2022
-                                                    </h3>
-                                                    <h4 class="timeline-title">HighRadius</h4>
-                                                    <p class="timeline-text">Gained insight into software development as
-                                                        a product and engineer intern. Built a full-stack web
-                                                        development
-                                                        project using React for frontend, and Java for backend.</p>
-                                                </div>
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> Nov-2021 to Jan-2022
-                                                    </h3>
-                                                    <h4 class="timeline-title">Android Study Jams, GDSC</h4>
-                                                    <p class="timeline-text">Learned Android development and implemented
-                                                        it by building various Android applications as part of Android
-                                                        Study
-                                                        Jams organized by Google Developer Student Club ITER.</p>
-                                                </div>
-                                                <!-- Timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> Oct-2021 to Nov-2021
-                                                    </h3>
-                                                    <h4 class="timeline-title">Android Development Associate,
-                                                        Entrepreneurship Network</h4>
-                                                    <p class="timeline-text">Learned Android development and worked in a
-                                                        team to build a Social Media Application using Firebase.</p>
-                                                </div>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Experience section end -->
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- service section -->
-            <section class="service section" id="services">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Services</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <!-- services item start -->
-
-                        <!-- services item ends -->
-                        <!-- services item start -->
-
-                        <!-- services item ends -->
-                        <!-- services item start -->
-                        <!-- <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-palette"></i>
-                                </div>
-                                <h4>Frontend Designing</h4>
-                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ea perspiciatis officia ex.</p>
-                            </div>
-                        </div> -->
-                        <!-- services item ends -->
-                        <!-- services item start -->
-                        <!-- <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-code"></i>
-                                </div>
-                                <h4>Java Developer</h4>
-                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ea perspiciatis officia ex.</p>
-                            </div>
-                        </div> -->
-                        <!-- services item ends -->
-                        <!-- services item start -->
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-bitcoin"></i>
-                                </div>
-                                <h4>Blockchain Developent</h4>
-                                <p>Blockchain Application developer with experience of developing various decentralized
-                                    applications</p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-laptop-code"></i>
-                                </div>
-                                <h4>Web Development</h4>
-                                <p>Full stack web developer with experience in MongoDb, Express Framework, ReactJs and
-                                    Nodejs (MERN). </p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-mobile-alt"></i>
-                                </div>
-                                <h4>Android Development</h4>
-                                <p>Intermedicate in Android developer </p>
-                            </div>
-                        </div>
-                        <!-- services item ends -->
-                        <!-- services item start -->
-                        <!-- <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-bullhorn"></i>
-                                </div>
-                                <h4>Data Scientist</h4>
-                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ea perspiciatis officia ex.</p>
-                            </div>
-                        </div> -->
-                        <!-- services item ends -->
-                    </div>
-                </div>
-            </section>
-            <!-- Certificate section -->
-            <section class="portfolio section" id="certificate">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Certificates</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-heading">
-
-                        </div>
-                    </div>
-                    <div class="row">
-                        <!-- portfolio item start -->
-                        <!-- <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/Subham Das - Blockchain.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/Subham Das - Blockchain.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div> -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/springBoot1to100.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/springBoot1to100.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/springBoot0to1.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/springBoot0to1.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/Blockchain Training - Certificate of Completion.pdf"
-                                        target="_blank">
-                                        <img src="./Certificates/certificate ss/blockchain training.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/HRC40902W_Subham Das_Internship Certificate.pdf"
-                                        target="_blank">
-                                        <img src="./Certificates/certificate ss/HighRadius corp.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/Android Study Jams certificate-subham das.pdf"
-                                        target="_blank">
-                                        <img src="./Certificates/certificate ss/Android Study Jams.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/React-Redux-Certification.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/1707388957860-certificate.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/Subham Exp Internship TAOS.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/Subham Exp TAOS.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/SOAWAL-30 certificates-Subham.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/SOA Weekly Academic Lecture.png" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/Certificate of Completion_ Subham das.pdf" target="_blank">
-                                        <img src="./Certificates/certificate ss/The enterprenureship network.png"
-                                            alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="./Certificates/Internship & Job Preparation Training - Certificate of Completion.pdf"
-                                        target="_blank">
-                                        <img src="./Certificates/certificate ss/Screenshot 2023-05-04 202639.png"
-                                            alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item end -->
-                        <!-- portfolio item start -->
-                        <!-- portfolio item end -->
-
-
-                    </div>
-                </div>
-            </section>
-
-            <!-- Portfolio start-->
-            <section class="portfolio section" id="portfolio">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>portfolio</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-heading">
-                            <h2>My Last Project : </h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://nike-clone-bz9g.vercel.app/" target="_blank">
-                                        <img src="./Projects ss/nike-clone.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Fully Functional Nike Clone
-                                            </h2>
-                                            <p class="makeitdark">
-
-                                                I developed a Nike clone app from scratch, using Tailwind CSS, MongoDB,
-                                                Node.js, and Express.js. Designed RESTful APIs for products, user
-                                                accounts, cart, reviews, and more. Implemented secure authentication
-                                                with PassportJS, integrated Razorpay for payments, and oversaw webhooks
-                                                for payment security.
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://e-commerce-three-hazel-79.vercel.app/" target="_blank">
-                                        <img src="./Projects ss/e-commerce.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                E-commercec application
-                                            </h2>
-                                            <p class="makeitdark">
-                                                Designed and launched a dynamic e-commerce platform, showcasing diverse
-                                                products and facilitating seamless transactions. Utilized innovative
-                                                UI/UX to enhance user experience.It is a full stack mern project with
-                                                admin controls
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://talk-e-tive.onrender.com/" target="_blank">
-                                        <img src="./Projects ss/chat-app.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Chat application
-                                            </h2>
-                                            <p class="makeitdark">
-                                                Engineered an advanced MERN Chat App for seamless 1:1/group chats via
-                                                Socket.io. Utilized React Redux for state management and Multer for
-                                                efficient photo storage. Proficient in MERN, Redux, Socket.io, and UX
-                                                optimization
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://hidden-grass-5518.on.fleek.co/" target="_blank">
-                                        <img src="./Projects ss/advanced-medical-storage.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Advanced Medical Storage Application
-                                            </h2>
-                                            <p class="makeitdark">
-                                                The Decentralized Advanced Medical Storage App uses Ethereum blockchain
-                                                to securely store medical data. Doctors and patients have user-friendly
-                                                interfaces, ensuring privacy and control. Patients can share their
-                                                records, doctors provide diagnoses, and patients control data access.
-                                                Revolutionizing healthcare!
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://shiny-mud-9369.on.fleek.co/" target="_blank">
-                                        <img src="./Projects ss/subham-event-booking.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Subham Event Booking
-                                            </h2>
-                                            <p class="makeitdark">
-                                                Developed a groundbreaking blockchain-based event booking application
-                                                that revolutionized the industry. Ensured secure and transparent
-                                                transactions while eliminating fraud and unnecessary intermediaries.
-                                                Simplified ticket authentication process, providing users with seamless
-                                                and hassle-free event experiences.
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://shiny-haze-5248.on.fleek.co/" target="_blank">
-                                        <img src="./Projects ss/subham crowdfunding.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Subham CrowdFunding
-                                            </h2>
-                                            <p class="makeitdark">
-                                                Our blockchain-powered crowdfunding app revolutionizes fundraising. It
-                                                ensures transparent transactions, immutability, and security. Empowering
-                                                creators and backers, it eliminates intermediaries, enhances trust, and
-                                                enables global participation in crowdfunding campaigns. Welcome to the
-                                                future of decentralized fundraising!
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://late-dew-4474.on.fleek.co/" target="_blank">
-                                        <img src="./Projects ss/subham medical record.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Subham Medical Record
-                                            </h2>
-                                            <p class="makeitdark">
-                                                This innovative medical record storage app gives patients complete
-                                                control over their data, with secure global access anytime. It includes
-                                                a data entry form and authorized access for patients . Using Solidity
-                                                smart contracts, it stores patient information on the Ethereum
-                                                blockchain securely
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item start -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://snowy-wildflower-0756.on.fleek.co/" target="_blank">
-                                        <img src="./Projects ss/subham token exchange.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Subham Token Exchange
-                                            </h2>
-                                            <p class="makeitdark">
-                                                It is possible to trade multiple cryptocurrencies on the website, which
-                                                is
-                                                built
-                                                using ReactJS with state management facilitated by Redux. The smart
-                                                contracts
-                                                utilized in this platform are composed in Solidity, allowing for the
-                                                creation of
-                                                a greater number of tokens in adherence to the ERC20 standard.
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <a href="https://small-mud-5128.on.fleek.co/" target="_blank">
-                                        <img src="./Projects ss/subham ether exchange.png" alt="">
-                                        <div class="project-details">
-
-                                            <h2 class="makeitdark">
-                                                Subham Ether Exchange
-                                            </h2>
-                                            <p class="makeitdark">
-                                                This application enables users to obtain an ERC-20 token by exchanging
-                                                it
-                                                with
-                                                Ethereum. The acquired token can then be utilized in the Subham
-                                                cryptocurrency
-                                                exchange to trade with other tokens, including mDAI or mETH.
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- portfolio item end -->
-
-
-                    </div>
-                </div>
-            </section>
-            <!-- Portfolio end-->
-            <!-- Contact start -->
-            <section class="contact section" id="contact">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Contact me</h2>
-                        </div>
-                    </div>
-                    <h3 class="contact-title padd-15">Have You Any Question?</h3>
-                    <h4 class="contact-sub-title padd-15">I'M AT YOUR SERVICE</h4>
-                    <div class="row">
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-phone"></i></div>
-                            <h4>Call me on</h4>
-                            <p>+91 8167032207</p>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <!-- <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-map-marker-alt"></i></div>
-                            <h4>Location</h4>
-                            <p>Siliguri</p>
-                        </div> -->
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-envelope"></i></div>
-                            <h4>Email</h4>
-                            <p>subham.das.81670@gmail.com</p>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-linkedin"></i></div>
-                            <h4>Linkedin</h4>
-                            <a href="https://www.linkedin.com/in/subham-das-a46978266/" target="_blank">
-                                <p>
-                                    subham-das-a46978266
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-youtube"></i></div>
-                            <h4>Youtube</h4>
-                            <a href="https://www.youtube.com/channel/UCN13-8LHlEDe1Chn53ltk9g" target="_blank">
-                                <p>
-                                    TheBlockchainCentury
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-github"></i></div>
-                            <h4>Github</h4>
-                            <a href="https://github.com/Subhamdas12" target="_blank">
-                                <p>
-                                    SubhamDas12
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-instagram"></i></div>
-                            <h4>Instagram</h4>
-                            <a href="https://www.instagram.com/thesubhamdas/?hl=en" target="_blank">
-                                <p>
-                                    thesubhamdas
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-code"></i></div>
-                            <h4>GeeksforGeeks</h4>
-                            <a href="https://auth.geeksforgeeks.org/user/subhamdam38m" target="_blank">
-                                <p>
-                                    subhamdam38m
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-code"></i></div>
-                            <h4>CodingNinja</h4>
-                            <a href="https://www.naukri.com/code360/profile/SubhamDas12" target="_blank">
-                                <p>
-                                    SubhamDas12
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                        <!-- contact info item start -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-code"></i></div>
-                            <h4>Leetcode</h4>
-                            <a href="https://leetcode.com/user3609Oh/" target="_blank">
-                                <p>
-                                    user3609Oh
-                                </p>
-                            </a>
-                        </div>
-                        <!-- contact info item end -->
-                    </div>
-                    <h3 class="contact-title padd-15">SEND ME AN EMAIL</h3>
-                    <h4 class="contact-sub-title padd-15">I'M VERY RSPONSIVE TO MESSAGES</h4>
-                    <!-- contact form -->
-                    <div class="row">
-                        <form class="contact-form padd-15"
-                            action="https://formsubmit.co/0d0b04ca96c0cb712d39e7def9434254" method="POST">
-                            <div class="row">
-                                <div class="form-item col-6 padd-15">
-                                    <div class="form-group">
-                                        <input type="text" name="Name" class="form-control" id="nameId"
-                                            placeholder="Name">
-                                    </div>
-                                </div>
-                                <div class="form-item col-6 padd-15">
-                                    <div class="form-group">
-                                        <input type="email" name="Email" class="form-control" id="emailId"
-                                            placeholder="Email">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <div class="form-group">
-                                        <input type="text" name="Subject" class="form-control" id="subjectId"
-                                            placeholder="Subject">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <div class="form-group">
-                                        <textarea name="Message" class="form-control" id="messageId"
-                                            placeholder="Message"></textarea>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <button type="submit" class="btn">Send Message</button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </section>
-            <!-- Contact end -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav aria-label="Sections (mobile)">
+            <a href="#profile"><sup>01</sup>About</a>
+            <a href="#experience"><sup>02</sup>Experience</a>
+            <a href="#work"><sup>03</sup>Work</a>
+            <a href="#stack"><sup>04</sup>Stack</a>
+            <a href="#contact"><sup>05</sup>Contact</a>
+        </nav>
+        <div class="mobile-menu-foot">
+            <a href="./Subham_Das_Resume_Java.pdf" target="_blank" rel="noopener" class="btn">Download résumé <span
+                    class="arrow" aria-hidden="true">↗</span></a>
+            <p>Kolkata, IN · <span data-clock-short>--:--</span> IST</p>
         </div>
     </div>
 
-    <!-- main container end -->
-    <!-- style switcher start -->
-    <div class="style-switcher">
-        <div class="style-switcher-toggler s-icon">
-            <i class="fas fa-cog fa-spin"></i>
+    <main id="main">
+        <!-- ============================== HERO ============================== -->
+        <section class="hero" id="top">
+            <div class="wrap">
+                <div class="hero-meta">
+                    <p class="hero-status"><span class="pulse" aria-hidden="true"></span>Software Engineer at
+                        Bitpastel</p>
+                    <p class="hero-clock">Kolkata, IN <span class="clock" data-clock>--:--:--</span> IST</p>
+                </div>
+
+                <div class="hero-grid">
+                    <div class="hero-intro">
+                        <h1 class="hero-title"><span class="mask"><span>Subham Das</span></span></h1>
+                        <p class="hero-role">Java Back-End Engineer</p>
+                        <p class="hero-lede">I build Java and Spring Boot back ends, microservices and the cloud
+                            infrastructure behind them: CI/CD, containers and Google Cloud. 2+ years of
+                            professional experience, currently at Bitpastel.</p>
+                        <div class="hero-ctas">
+                            <a class="btn" href="#work">View projects <span class="arrow arrow--down"
+                                    aria-hidden="true">↓</span></a>
+                            <a class="btn btn--ghost" href="./Subham_Das_Resume_Java.pdf" target="_blank"
+                                rel="noopener">Download résumé <span class="arrow" aria-hidden="true">↗</span></a>
+                        </div>
+                        <ul class="hero-links" aria-label="Profiles">
+                            <li><a href="https://github.com/Subhamdas12" target="_blank" rel="noopener">GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/subham-das-a46978266/" target="_blank"
+                                    rel="noopener">LinkedIn</a></li>
+                            <li><a href="mailto:subham.das.81670@gmail.com">Email</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Spring Boot "IDE" -->
+                    <div class="ide" data-ide>
+                        <div class="ide-tabs" role="tablist" aria-label="Editor tabs">
+                            <button class="ide-tab" type="button" role="tab" id="tab-run" aria-controls="pane-run"
+                                aria-selected="true"><span class="ico ico--run" aria-hidden="true"></span>Run:
+                                SubhamDasApplication</button>
+                            <button class="ide-tab" type="button" role="tab" id="tab-java" aria-controls="pane-java"
+                                aria-selected="false" tabindex="-1"><span class="ico ico--java"
+                                    aria-hidden="true">J</span>SubhamDas.java</button>
+                            <button class="ide-tab" type="button" role="tab" id="tab-yml" aria-controls="pane-yml"
+                                aria-selected="false" tabindex="-1"><span class="ico ico--yml"
+                                    aria-hidden="true">Y</span>application.yml</button>
+                        </div>
+
+                        <div class="ide-body">
+                            <div class="ide-pane ide-pane--console" id="pane-run" role="tabpanel"
+                                aria-labelledby="tab-run" tabindex="0" data-console>
+                                <div class="ln c-prompt" data-type>$ ./mvnw spring-boot:run</div>
+                                <div class="ln"></div>
+                                <div class="ln c-banner"> ____  _   _ ____  _   _    _    __  __ </div>
+                                <div class="ln c-banner">/ ___|| | | | __ )| | | |  / \  |  \/  |</div>
+                                <div class="ln c-banner">\___ \| | | |  _ \| |_| | / _ \ | |\/| |</div>
+                                <div class="ln c-banner"> ___) | |_| | |_) |  _  |/ ___ \| |  | |</div>
+                                <div class="ln c-banner">|____/ \___/|____/|_| |_/_/   \_\_|  |_|</div>
+                                <div class="ln c-dim"> :: java back-end ::              (v<span data-exp-years>2.4</span>)</div>
+                                <div class="ln"></div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:01</span> <span class="lvl-info"> INFO</span> <span class="c-logger">Application </span> : Starting SubhamDas on Java 17</div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:01</span> <span class="lvl-info"> INFO</span> <span class="c-logger">Experience  </span> : Software Engineer, Bitpastel</div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:02</span> <span class="lvl-info"> INFO</span> <span class="c-logger">Experience  </span> : Software Developer, Cogzin</div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:02</span> <span class="lvl-info"> INFO</span> <span class="c-logger">Platform    </span> : 50,000 users served</div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:03</span> <span class="lvl-info"> INFO</span> <span class="c-logger">CloudRun    </span> : 500 → 8,000 concurrent users</div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:03</span> <span class="lvl-info"> INFO</span> <span class="c-logger">Ingestion   </span> : 1M+ rows/hour, ~10x throughput</div>
+                                <div class="ln"><span class="c-time" data-ts>10:42:04</span> <span class="lvl-info"> INFO</span> <span class="c-logger">Application </span> : Started: <span data-exp-years>2.4</span> years in production</div>
+                                <div class="ln"><span class="caret" aria-hidden="true"></span></div>
+                            </div>
+
+                            <div class="ide-pane ide-pane--code" id="pane-java" role="tabpanel"
+                                aria-labelledby="tab-java" tabindex="0" hidden>
+                                <div class="ln"><span class="tk-k">package</span> dev.subham;</div>
+                                <div class="ln"></div>
+                                <div class="ln"><span class="tk-a">@Service</span></div>
+                                <div class="ln"><span class="tk-k">public class</span> <span class="tk-t">SubhamDas</span> <span class="tk-k">implements</span> <span class="tk-t">BackendEngineer</span> {</div>
+                                <div class="ln"></div>
+                                <div class="ln">    <span class="tk-t">String</span> role = <span class="tk-s">"Software Engineer @ Bitpastel"</span>;</div>
+                                <div class="ln">    <span class="tk-t">String</span> base = <span class="tk-s">"Kolkata, IN"</span>;</div>
+                                <div class="ln"></div>
+                                <div class="ln">    <span class="tk-a">@Override</span></div>
+                                <div class="ln">    <span class="tk-k">public</span> <span class="tk-t">List</span>&lt;<span class="tk-t">String</span>&gt; <span class="tk-f">stack</span>() {</div>
+                                <div class="ln">        <span class="tk-k">return</span> <span class="tk-t">List</span>.<span class="tk-f">of</span>(<span class="tk-s">"Java 17"</span>, <span class="tk-s">"Spring Boot 3"</span>,</div>
+                                <div class="ln">                <span class="tk-s">"Kafka"</span>, <span class="tk-s">"Redis"</span>, <span class="tk-s">"PostgreSQL"</span>,</div>
+                                <div class="ln">                <span class="tk-s">"Docker"</span>, <span class="tk-s">"GKE"</span>, <span class="tk-s">"Cloud Run"</span>);</div>
+                                <div class="ln">    }</div>
+                                <div class="ln"></div>
+                                <div class="ln">    <span class="tk-a">@Override</span></div>
+                                <div class="ln">    <span class="tk-k">public</span> <span class="tk-t">Impact</span> <span class="tk-f">shipped</span>() {</div>
+                                <div class="ln">        <span class="tk-k">return new</span> <span class="tk-t">Impact</span>(<span class="tk-s">"50K users"</span>,</div>
+                                <div class="ln">                <span class="tk-s">"8,000 concurrent"</span>, <span class="tk-s">"1M+ rows/hr"</span>);</div>
+                                <div class="ln">    }</div>
+                                <div class="ln">}</div>
+                            </div>
+
+                            <div class="ide-pane ide-pane--code" id="pane-yml" role="tabpanel"
+                                aria-labelledby="tab-yml" tabindex="0" hidden>
+                                <div class="ln"><span class="tk-t">spring</span>:</div>
+                                <div class="ln">  <span class="tk-t">application</span>:</div>
+                                <div class="ln">    <span class="tk-t">name</span>: <span class="tk-s">subham-das</span></div>
+                                <div class="ln">  <span class="tk-t">profiles</span>:</div>
+                                <div class="ln">    <span class="tk-t">active</span>: <span class="tk-s">backend-engineer</span></div>
+                                <div class="ln"></div>
+                                <div class="ln"><span class="tk-t">server</span>:</div>
+                                <div class="ln">  <span class="tk-t">port</span>: <span class="tk-n">8080</span></div>
+                                <div class="ln"></div>
+                                <div class="ln"><span class="tk-t">engineer</span>:</div>
+                                <div class="ln">  <span class="tk-t">role</span>: <span class="tk-s">Software Engineer</span></div>
+                                <div class="ln">  <span class="tk-t">company</span>: <span class="tk-s">Bitpastel</span></div>
+                                <div class="ln">  <span class="tk-t">based-in</span>: <span class="tk-s">Kolkata, India</span></div>
+                                <div class="ln">  <span class="tk-t">experience</span>: <span class="tk-s"><span data-exp-years>2.4</span> years</span></div>
+                                <div class="ln">  <span class="tk-t">award</span>: <span class="tk-s">Above &amp; Beyond Performer</span></div>
+                                <div class="ln">  <span class="tk-t">email</span>: <span class="tk-s">subham.das.81670@gmail.com</span></div>
+                                <div class="ln">  <span class="tk-t">github</span>: <span class="tk-s">github.com/Subhamdas12</span></div>
+                            </div>
+                        </div>
+
+                        <div class="ide-status">
+                            <span>⎇ main</span>
+                            <span>Java 17</span>
+                            <span class="ide-status-hide">Spring Boot 3</span>
+                            <span class="ide-status-right" data-run-state>● Running on :8080</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== NUMBERS ============================== -->
+        <section class="stats-band" aria-label="Impact in numbers">
+            <div class="wrap stats" data-stagger>
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="50">50</span><span class="unit">K</span></p>
+                    <p class="stat-label">users on the LinkedIn-style platform whose back end I built at Bitpastel</p>
+                </div>
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="8000">8,000</span></p>
+                    <p class="stat-label">concurrent users, up from 500, after I moved that platform off a single VM
+                        onto Cloud Run</p>
+                </div>
+                <div class="stat" data-reveal>
+                    <p class="stat-num">1<span class="unit">M+</span><small>/hr</small></p>
+                    <p class="stat-label">rows through the ingestion pipeline on Cloud Run functions, about 10× the old
+                        rate</p>
+                </div>
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="23">23</span><span class="unit">K+</span></p>
+                    <p class="stat-label">active users in under six months on a SaaS app where I was the only developer
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="core-stack">
+            <div class="wrap core-stack-inner">
+                <p class="core-stack-label">Core stack</p>
+                <ul class="core-stack-list">
+                    <li>Java 17</li>
+                    <li>Spring Boot 3</li>
+                    <li>Spring Cloud</li>
+                    <li>Microservices</li>
+                    <li>Kafka</li>
+                    <li>Redis</li>
+                    <li>PostgreSQL</li>
+                    <li>Docker</li>
+                    <li>Kubernetes</li>
+                    <li>GCP Cloud Run</li>
+                </ul>
+            </div>
         </div>
-        <div class="day-night s-icon">
-            <i class="fas "></i>
+
+        <!-- ============================== 01 PROFILE ============================== -->
+        <section class="section profile" id="profile" aria-labelledby="profile-title">
+            <div class="wrap profile-grid">
+                <figure class="portrait" data-reveal>
+                    <div class="portrait-frame">
+                        <img src="./images/subhamdas-1200.jpg" width="1200" height="1569" loading="lazy"
+                            alt="Subham Das smiling, wearing sunglasses and a mustard kurta, on a leafy street">
+                        <span class="crop crop--tl"></span><span class="crop crop--tr"></span>
+                        <span class="crop crop--bl"></span><span class="crop crop--br"></span>
+                    </div>
+                    <figcaption><span>Subham Das</span><span>Kolkata, India</span></figcaption>
+                </figure>
+
+                <div class="profile-body">
+                    <p class="eyebrow" data-reveal><span>01</span>About</p>
+                    <h2 class="display" id="profile-title" data-reveal>I design and build Java back ends that scale,
+                        and the infrastructure they run on.</h2>
+
+                    <div class="prose" data-reveal>
+                        <p>I'm a Java back-end engineer with <strong>2+ years</strong> of professional experience,
+                            including the deployment side: CI/CD, containers and cloud infrastructure on GCP.</p>
+                        <p>At <strong>Bitpastel</strong> in Kolkata I build the back end for two products: a
+                            cloud-based information platform, and a LinkedIn-style professional network that now
+                            serves 50,000 users. I proposed and delivered that network's migration from a single VM
+                            to Google Cloud Run, raising capacity from 500 to 8,000 concurrent users at a lower
+                            hosting cost.</p>
+                        <p>Before that I was the sole developer at <strong>Cogzin</strong> on a SaaS web and mobile
+                            application that reached 23,000+ active users in under six months. I also build Spring
+                            Boot microservices projects and publish the walkthroughs on YouTube.</p>
+                    </div>
+
+                    <dl class="facts" data-reveal>
+                        <div>
+                            <dt>Based in</dt>
+                            <dd>Kolkata, West Bengal, India</dd>
+                        </div>
+                        <div>
+                            <dt>Currently</dt>
+                            <dd>Software Engineer, Bitpastel</dd>
+                        </div>
+                        <div>
+                            <dt>Education</dt>
+                            <dd>BTech, Computer Science &amp; Engineering<br>ITER, Siksha &lsquo;O&rsquo; Anusandhan University,
+                                Bhubaneswar · 2019–2023<span class="dd-note">Coursework: data structures &amp;
+                                    algorithms, DBMS, computer networks, operating systems</span></dd>
+                        </div>
+                        <div>
+                            <dt>Recognition</dt>
+                            <dd>Above &amp; Beyond Performer award, Bitpastel</dd>
+                        </div>
+                        <div>
+                            <dt>YouTube</dt>
+                            <dd><a class="ulink" href="https://www.youtube.com/channel/UCN13-8LHlEDe1Chn53ltk9g"
+                                    target="_blank" rel="noopener">The AI Century ↗</a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== 02 EXPERIENCE ============================== -->
+        <section class="section experience" id="experience" aria-labelledby="exp-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="eyebrow" data-reveal><span>02</span>Experience</p>
+                    <h2 class="display" id="exp-title" data-reveal>Building production back ends since 2024.</h2>
+                </div>
+
+                <!-- Bitpastel -->
+                <article class="job" data-reveal>
+                    <header class="job-side">
+                        <p class="job-when"><span>Jun 2025</span><span class="job-dash"></span><span
+                                class="job-now"><span class="pulse" aria-hidden="true"></span>Present</span></p>
+                        <h3 class="job-org">Bitpastel</h3>
+                        <p class="job-role">Software Engineer</p>
+                        <p class="job-place">Kolkata, India · Hybrid · Full-time</p>
+                        <p class="award">
+                            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M12 2.5l2.6 6.1 6.6.5-5 4.3 1.6 6.4L12 16.4l-5.8 3.4 1.6-6.4-5-4.3 6.6-.5z" />
+                            </svg>
+                            Above &amp; Beyond Performer
+                        </p>
+                    </header>
+
+                    <div class="job-main">
+                        <div class="proj">
+                            <h4>Information-as-a-Service platform <small>Java · Spring Boot</small></h4>
+                            <ul class="bullets">
+                                <li>Built Java and Spring Boot back-end services for a cloud-based information platform
+                                    and its dashboard, in a team of 3 to 5 engineers.</li>
+                                <li>Built the data ingestion pipeline on Cloud Run functions with bulk insert-update,
+                                    multithreaded processing and restart checkpoints, so a failed run picks up from the
+                                    last processed record. Throughput went to <b class="hl">over 1 million rows per
+                                        hour</b>, about 10× the previous rate.</li>
+                                <li>Built an AI pipeline with LangGraph, LangChain and LangSmith that writes profile and
+                                    group summaries for the dashboard.</li>
+                            </ul>
+                        </div>
+                        <div class="proj">
+                            <h4>Professional networking platform <small>Java · Spring Boot</small></h4>
+                            <ul class="bullets">
+                                <li>Built the back end of a LinkedIn-style platform with jobs, events and
+                                    notifications, now serving <b class="hl">50,000 users</b>.</li>
+                                <li>Proposed and delivered its migration from a VM to Cloud Run, working alone: Artifact
+                                    Registry, CI/CD on GCP, a load balancer and Memorystore for Redis. Capacity went from
+                                    <b class="hl">500 to 8,000 concurrent users</b> and hosting got cheaper.
+                                </li>
+                                <li>Built a LangGraph, LangChain and LangSmith pipeline that analyzes resumes and
+                                    generates feedback and profile summaries.</li>
+                            </ul>
+                        </div>
+                        <div class="proj">
+                            <h4>Across both</h4>
+                            <ul class="bullets">
+                                <li>Removed N+1 query patterns and tuned queries on tables with millions of rows,
+                                    cutting API response times.</li>
+                                <li>Own back-end design decisions for new features, review pull requests and mentor
+                                    junior developers.</li>
+                            </ul>
+                        </div>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>Cloud Run</li>
+                            <li>Cloud Run functions</li>
+                            <li>Artifact Registry</li>
+                            <li>Memorystore · Redis</li>
+                            <li>CI/CD</li>
+                            <li>LangGraph</li>
+                            <li>LangChain</li>
+                            <li>LangSmith</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Cogzin -->
+                <article class="job" data-reveal>
+                    <header class="job-side">
+                        <p class="job-when"><span>Jun 2024</span><span class="job-dash"></span><span>Mar
+                                2025</span></p>
+                        <h3 class="job-org">Cogzin</h3>
+                        <p class="job-role">Software Developer</p>
+                        <p class="job-place">Siliguri, India · On-site · Full-time</p>
+                    </header>
+
+                    <div class="job-main">
+                        <div class="proj">
+                            <h4>SaaS web &amp; mobile application <small>sole developer</small></h4>
+                            <ul class="bullets">
+                                <li>Took it from first commit to <b class="hl">23,000+ active users in under six
+                                        months</b>: Java and Spring Boot back end, PostgreSQL with PostGIS, React.js and
+                                    React Native front end.</li>
+                                <li>Added JWT authentication, role-based access control, project-management workflows,
+                                    and maps with OpenLayers and the Google Maps API.</li>
+                            </ul>
+                        </div>
+                        <div class="proj">
+                            <h4>Bank statement analyzer <small>fintech loan platform</small></h4>
+                            <ul class="bullets">
+                                <li>Built it on AWS Textract OCR to produce end-of-day totals, credit and debit
+                                    breakdowns and transaction-level reports. Reworked the MongoDB schema and processing
+                                    logic to cut statement processing time by <b class="hl">10%</b>.</li>
+                            </ul>
+                        </div>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>PostgreSQL</li>
+                            <li>PostGIS</li>
+                            <li>JWT</li>
+                            <li>React.js</li>
+                            <li>React Native</li>
+                            <li>OpenLayers</li>
+                            <li>AWS Textract</li>
+                            <li>MongoDB</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Internships + education -->
+                <div class="earlier">
+                    <div class="earlier-block" data-reveal>
+                        <h3 class="mini-head">Internships</h3>
+                        <div class="mini">
+                            <p class="mini-when">Jan – Apr 2022</p>
+                            <div>
+                                <p class="mini-title">HighRadius <span>Product &amp; Engineering Intern</span></p>
+                                <p>Built an AI-enabled B2B invoice management app for fintech.</p>
+                            </div>
+                        </div>
+                        <div class="mini">
+                            <p class="mini-when">Aug – Nov 2021</p>
+                            <div>
+                                <p class="mini-title">The Entrepreneurship Network <span>Android Development
+                                        Associate · remote</span></p>
+                                <p>Built Android apps in Java.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="earlier-block" data-reveal>
+                        <h3 class="mini-head">Education</h3>
+                        <div class="mini">
+                            <p class="mini-when">2019 – 2023</p>
+                            <div>
+                                <p class="mini-title">BTech, Computer Science &amp; Engineering</p>
+                                <p>ITER, Siksha &lsquo;O&rsquo; Anusandhan University, Bhubaneswar · 2019–2023</p>
+                                <p>Coursework: data structures &amp; algorithms, DBMS, computer networks, operating
+                                    systems</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== 03 WORK ============================== -->
+        <section class="section work" id="work" aria-labelledby="work-title">
+            <div class="wrap">
+                <div class="section-head section-head--split">
+                    <div>
+                        <p class="eyebrow" data-reveal><span>03</span>Projects</p>
+                        <h2 class="display" id="work-title" data-reveal>Spring Boot systems, designed end to end.
+                        </h2>
+                    </div>
+                    <p class="section-note" data-reveal>Personal projects built outside work. Both have source code
+                        on GitHub and a recorded walkthrough.</p>
+                </div>
+
+                <!-- LinkedIn clone -->
+                <article class="build" data-reveal>
+                    <figure class="build-visual">
+                        <figcaption class="build-fig"><span>fig. 3.1</span><span>linkedin-clone / topology</span>
+                        </figcaption>
+                        <svg class="dg" viewBox="0 0 440 392" role="img"
+                            aria-label="Architecture: a client calls the API gateway with a JWT. The gateway uses the Eureka discovery server and Spring Cloud Config, and routes to user, posts, connection and notification services. Posts and connection services publish to Kafka, which feeds the notification service. Data lives in PostgreSQL and Neo4j with Redis caching. Observability through Zipkin, Micrometer and ELK; everything ships as Docker images to GKE.">
+                            <!-- client -->
+                            <rect class="node" x="170" y="6" width="100" height="30" rx="15" />
+                            <text x="220" y="25" text-anchor="middle">client</text>
+                            <path class="flow" d="M220 36 V62" />
+                            <text class="acc tiny" x="228" y="53">jwt</text>
+
+                            <!-- gateway row -->
+                            <rect class="node node--acc" x="150" y="62" width="140" height="34" rx="7" />
+                            <text x="220" y="83" text-anchor="middle">api-gateway</text>
+                            <rect class="node" x="6" y="62" width="126" height="34" rx="7" />
+                            <text x="69" y="83" text-anchor="middle">discovery-server</text>
+                            <text class="dim" x="69" y="111" text-anchor="middle">eureka</text>
+                            <rect class="node" x="308" y="62" width="126" height="34" rx="7" />
+                            <text x="371" y="83" text-anchor="middle">config-server</text>
+                            <text class="dim" x="371" y="111" text-anchor="middle">spring cloud config</text>
+                            <path class="wire wire--dash" d="M132 79 H150 M290 79 H308" />
+
+                            <!-- bus to services -->
+                            <path class="flow" d="M220 96 V124" />
+                            <path class="wire" d="M55 124 H385 M55 124 V140 M165 124 V140 M275 124 V140 M385 124 V140" />
+
+                            <!-- services -->
+                            <rect class="node" x="6" y="140" width="98" height="34" rx="7" />
+                            <text x="55" y="161" text-anchor="middle">user</text>
+                            <rect class="node" x="116" y="140" width="98" height="34" rx="7" />
+                            <text x="165" y="161" text-anchor="middle">posts</text>
+                            <rect class="node" x="226" y="140" width="98" height="34" rx="7" />
+                            <text x="275" y="161" text-anchor="middle">connection</text>
+                            <rect class="node" x="336" y="140" width="98" height="34" rx="7" />
+                            <text x="385" y="161" text-anchor="middle">notification</text>
+
+                            <!-- services to data -->
+                            <path class="wire" d="M55 174 V262 M165 242 V262 M275 242 V262" />
+                            <path class="flow" d="M165 174 V212" />
+                            <path class="flow" d="M275 174 V212" />
+                            <path class="flow" d="M385 212 V174" />
+
+                            <!-- kafka -->
+                            <rect class="node node--kafka" x="116" y="212" width="318" height="30" rx="7" />
+                            <text class="acc" x="130" y="231">kafka</text>
+                            <text class="dim" x="420" y="231" text-anchor="end">posts · connection → notification</text>
+
+                            <!-- data -->
+                            <rect class="node" x="6" y="262" width="208" height="42" rx="7" />
+                            <text x="110" y="280" text-anchor="middle">postgresql</text>
+                            <text class="dim" x="110" y="295" text-anchor="middle">transactional data</text>
+                            <rect class="node" x="226" y="262" width="98" height="42" rx="7" />
+                            <text x="275" y="280" text-anchor="middle">neo4j</text>
+                            <text class="dim" x="275" y="295" text-anchor="middle">connections</text>
+                            <rect class="node" x="336" y="262" width="98" height="42" rx="7" />
+                            <text x="385" y="280" text-anchor="middle">redis</text>
+                            <text class="dim" x="385" y="295" text-anchor="middle">cache</text>
+
+                            <!-- platform band -->
+                            <rect class="band" x="6" y="324" width="428" height="60" rx="9" />
+                            <path class="wire" d="M220 336 V372" />
+                            <text class="dim" x="22" y="346">observe</text>
+                            <text x="22" y="366">zipkin · micrometer · elk</text>
+                            <text class="dim" x="236" y="346">ship</text>
+                            <text x="236" y="366">docker → gke</text>
+                        </svg>
+                    </figure>
+
+                    <div class="build-info">
+                        <p class="build-idx">P/01 · Microservices</p>
+                        <h3 class="build-title">LinkedIn Clone</h3>
+                        <p class="build-sub">7 Spring Boot services · event-driven with Kafka · deployed on GKE</p>
+                        <ul class="bullets">
+                            <li>Java and Spring Boot microservices with JWT authentication, Redis caching, Kafka
+                                messaging, and service discovery through Eureka and OpenFeign.</li>
+                            <li>Spring Cloud Config for configuration, Zipkin tracing, Micrometer metrics and ELK
+                                logging.</li>
+                            <li>PostgreSQL for transactional data and Neo4j for connection-graph queries. Every service
+                                is packaged with Docker and deployed to GKE.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>Spring Cloud</li>
+                            <li>Eureka</li>
+                            <li>OpenFeign</li>
+                            <li>Kafka</li>
+                            <li>Redis</li>
+                            <li>Neo4j</li>
+                            <li>Docker</li>
+                            <li>GKE</li>
+                        </ul>
+                        <div class="build-links">
+                            <a class="btn" href="https://github.com/Subhamdas12/linkedin-clone" target="_blank"
+                                rel="noopener">Source <span class="arrow" aria-hidden="true">↗</span></a>
+                            <a class="btn btn--ghost" href="https://youtu.be/P4x3fl0yLLw" target="_blank"
+                                rel="noopener"><span class="play" aria-hidden="true"></span>Watch the
+                                demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Uber clone -->
+                <article class="build build--flip" data-reveal>
+                    <figure class="build-visual">
+                        <figcaption class="build-fig"><span>fig. 3.2</span><span>uber-app / request flow</span>
+                        </figcaption>
+                        <svg class="dg" viewBox="0 0 440 400" role="img"
+                            aria-label="Request flow: rider and driver requests pass through Spring Security (JWT, Google OAuth, role-based access) to the Auth, Rider and Driver controllers. Ride logic uses swappable strategies: driver matching by nearest or highest-rated driver, fare by default or surge pricing, and payment by cash or wallet. Locations are stored in PostgreSQL with PostGIS, and the code is tested with JUnit and Mockito.">
+                            <!-- actors -->
+                            <rect class="node" x="40" y="6" width="110" height="30" rx="15" />
+                            <text x="95" y="25" text-anchor="middle">rider</text>
+                            <rect class="node" x="290" y="6" width="110" height="30" rx="15" />
+                            <text x="345" y="25" text-anchor="middle">driver</text>
+                            <path class="flow" d="M95 36 V62" />
+                            <path class="flow" d="M345 36 V62" />
+
+                            <!-- security -->
+                            <rect class="node node--acc" x="6" y="62" width="428" height="36" rx="7" />
+                            <text x="22" y="84">spring security</text>
+                            <text class="acc" x="418" y="84" text-anchor="end">jwt · google oauth · rbac</text>
+
+                            <!-- controllers -->
+                            <path class="flow" d="M220 98 V108" />
+                            <path class="wire" d="M73 108 H367 M73 108 V118 M220 108 V118 M367 108 V118" />
+                            <rect class="node" x="6" y="118" width="134" height="32" rx="7" />
+                            <text x="73" y="138" text-anchor="middle">AuthController</text>
+                            <rect class="node" x="153" y="118" width="134" height="32" rx="7" />
+                            <text x="220" y="138" text-anchor="middle">RiderController</text>
+                            <rect class="node" x="300" y="118" width="134" height="32" rx="7" />
+                            <text x="367" y="138" text-anchor="middle">DriverController</text>
+
+                            <!-- strategies -->
+                            <path class="flow" d="M220 150 V168" />
+                            <rect class="group" x="6" y="168" width="428" height="126" rx="10" />
+                            <text class="dim" x="22" y="188">strategies/</text>
+
+                            <g class="pick" style="--delay: 0s">
+                                <text class="col" x="81" y="210" text-anchor="middle">DriverMatching</text>
+                                <rect class="chip chip--a" x="17" y="220" width="128" height="26" rx="13" />
+                                <text class="chip-t chip-t--a" x="81" y="237" text-anchor="middle">nearest</text>
+                                <rect class="chip chip--b" x="17" y="252" width="128" height="26" rx="13" />
+                                <text class="chip-t chip-t--b" x="81" y="269" text-anchor="middle">highest-rated</text>
+                            </g>
+                            <g class="pick" style="--delay: -1.6s">
+                                <text class="col" x="220" y="210" text-anchor="middle">RideFare</text>
+                                <rect class="chip chip--a" x="156" y="220" width="128" height="26" rx="13" />
+                                <text class="chip-t chip-t--a" x="220" y="237" text-anchor="middle">default</text>
+                                <rect class="chip chip--b" x="156" y="252" width="128" height="26" rx="13" />
+                                <text class="chip-t chip-t--b" x="220" y="269" text-anchor="middle">surge</text>
+                            </g>
+                            <g class="pick" style="--delay: -3.2s">
+                                <text class="col" x="359" y="210" text-anchor="middle">Payment</text>
+                                <rect class="chip chip--a" x="295" y="220" width="128" height="26" rx="13" />
+                                <text class="chip-t chip-t--a" x="359" y="237" text-anchor="middle">cash</text>
+                                <rect class="chip chip--b" x="295" y="252" width="128" height="26" rx="13" />
+                                <text class="chip-t chip-t--b" x="359" y="269" text-anchor="middle">wallet</text>
+                            </g>
+
+                            <!-- persistence + tests -->
+                            <path class="flow" d="M145 294 V312" />
+                            <rect class="node" x="6" y="312" width="278" height="44" rx="7" />
+                            <text x="145" y="330" text-anchor="middle">postgresql + postgis</text>
+                            <text class="dim" x="145" y="346" text-anchor="middle">live rider &amp; driver locations</text>
+                            <rect class="node" x="296" y="312" width="138" height="44" rx="7" />
+                            <text x="365" y="330" text-anchor="middle">junit · mockito</text>
+                            <text class="dim" x="365" y="346" text-anchor="middle">unit + integration</text>
+                            <text class="dim" x="220" y="386" text-anchor="middle">rest api · documented with swagger / openapi</text>
+                        </svg>
+                    </figure>
+
+                    <div class="build-info">
+                        <p class="build-idx">P/02 · Location-based back end</p>
+                        <h3 class="build-title">Uber Clone</h3>
+                        <p class="build-sub">Spring Security · Strategy pattern · PostGIS</p>
+                        <ul class="bullets">
+                            <li>Ride-hailing back end in Java and Spring Boot, secured with Spring Security: JWT, Google
+                                OAuth sign-in and role-based access control.</li>
+                            <li>Driver matching, fare calculation and payments are swappable strategies: nearest or
+                                highest-rated driver, default or surge pricing, cash or wallet.</li>
+                            <li>PostGIS for real-time driver and rider locations, Swagger/OpenAPI docs, and unit and
+                                integration tests with JUnit and Mockito.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Technologies">
+                            <li>Spring Security</li>
+                            <li>JWT</li>
+                            <li>Google OAuth</li>
+                            <li>PostGIS</li>
+                            <li>OpenAPI</li>
+                            <li>JUnit</li>
+                            <li>Mockito</li>
+                        </ul>
+                        <div class="build-links">
+                            <a class="btn" href="https://github.com/Subhamdas12/Uber-App" target="_blank"
+                                rel="noopener">Source <span class="arrow" aria-hidden="true">↗</span></a>
+                            <a class="btn btn--ghost" href="https://youtu.be/2fqOWIK1O14" target="_blank"
+                                rel="noopener"><span class="play" aria-hidden="true"></span>Watch the
+                                demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Archive -->
+                <div class="archive" id="archive">
+                    <div class="archive-head" data-reveal>
+                        <h3>Archive <sup>2022–23</sup></h3>
+                        <p>Older projects, mostly MERN and Ethereum, from before I focused on Java back ends.<span
+                                class="hover-only"> Hover a row for a screenshot.</span></p>
+                    </div>
+                    <ol class="archive-list">
+                        <li class="arch" data-preview="./images/archive/nike-clone.jpg">
+                            <span class="arch-idx">01</span>
+                            <span class="arch-name">Nike Clone</span>
+                            <span class="arch-desc">REST APIs, PassportJS auth, Razorpay payments and webhooks</span>
+                            <span class="arch-stack">Node · Express · MongoDB · Tailwind</span>
+                            <span class="arch-links"><a href="https://nike-clone-bz9g.vercel.app/" target="_blank"
+                                    rel="noopener">Live ↗</a><a href="https://github.com/Subhamdas12/Nike-clone"
+                                    target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/e-commerce.jpg">
+                            <span class="arch-idx">02</span>
+                            <span class="arch-name">E-commerce</span>
+                            <span class="arch-desc">Full-stack store with an admin panel</span>
+                            <span class="arch-stack">MongoDB · Express · React · Node</span>
+                            <span class="arch-links"><a href="https://e-commerce-three-hazel-79.vercel.app/"
+                                    target="_blank" rel="noopener">Live ↗</a><a
+                                    href="https://github.com/Subhamdas12/E-commerce" target="_blank"
+                                    rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/chat-app.jpg">
+                            <span class="arch-idx">03</span>
+                            <span class="arch-name">Talk-e-tive</span>
+                            <span class="arch-desc">1:1 and group chat over Socket.io, with photo uploads</span>
+                            <span class="arch-stack">MERN · Redux · Socket.io · Multer</span>
+                            <span class="arch-links"><a href="https://talk-e-tive.onrender.com/" target="_blank"
+                                    rel="noopener">Live ↗</a><a href="https://github.com/Subhamdas12/talk-e-tive"
+                                    target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/medical-storage.jpg">
+                            <span class="arch-idx">04</span>
+                            <span class="arch-name">Advanced Medical Storage</span>
+                            <span class="arch-desc">Patients own their records on-chain, doctors add diagnoses</span>
+                            <span class="arch-stack">Solidity · Ethereum · React</span>
+                            <span class="arch-links"><a href="https://github.com/Subhamdas12/Advanced-Medical-Storage"
+                                    target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/medical-record.jpg">
+                            <span class="arch-idx">05</span>
+                            <span class="arch-name">Medical Record</span>
+                            <span class="arch-desc">Patient data stored by Solidity smart contracts</span>
+                            <span class="arch-stack">Solidity · Ethereum</span>
+                            <span class="arch-links"><a href="https://github.com/Subhamdas12/MedicalRecordStorage"
+                                    target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/token-exchange.jpg">
+                            <span class="arch-idx">06</span>
+                            <span class="arch-name">Token Exchange</span>
+                            <span class="arch-desc">Trade multiple ERC-20 tokens</span>
+                            <span class="arch-stack">React · Redux · Solidity</span>
+                            <span class="arch-links"><a href="https://github.com/Subhamdas12/Subham-Token-Exchange"
+                                    target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/ether-exchange.jpg">
+                            <span class="arch-idx">07</span>
+                            <span class="arch-name">Ether Exchange</span>
+                            <span class="arch-desc">Swap ETH for the token used on the exchange above</span>
+                            <span class="arch-stack">Solidity · ERC-20</span>
+                            <span class="arch-links"><a href="https://github.com/Subhamdas12/Subham-Ether-Exchange"
+                                    target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/event-booking.jpg">
+                            <span class="arch-idx">08</span>
+                            <span class="arch-name">Event Booking</span>
+                            <span class="arch-desc">On-chain ticketing with no middleman</span>
+                            <span class="arch-stack">Solidity · Ethereum</span>
+                            <span class="arch-links"><span class="arch-off">Offline</span></span>
+                        </li>
+                        <li class="arch" data-preview="./images/archive/crowdfunding.jpg">
+                            <span class="arch-idx">09</span>
+                            <span class="arch-name">CrowdFunding</span>
+                            <span class="arch-desc">Crowdfunding campaigns on Ethereum</span>
+                            <span class="arch-stack">Solidity · Ethereum</span>
+                            <span class="arch-links"><span class="arch-off">Offline</span></span>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== 04 STACK ============================== -->
+        <section class="section stack" id="stack" aria-labelledby="stack-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="eyebrow" data-reveal><span>04</span>Stack</p>
+                    <h2 class="display" id="stack-title" data-reveal>Technical skills.</h2>
+                </div>
+
+                <div class="stack-list">
+                    <div class="stack-row" data-reveal>
+                        <span class="stack-idx">01</span>
+                        <h3>Java &amp; Spring Boot</h3>
+                        <ul class="stack-items">
+                            <li class="is-key">Java 17</li>
+                            <li class="is-key">Spring Boot 3</li>
+                            <li>Spring MVC</li>
+                            <li>Spring Data JPA</li>
+                            <li>Hibernate</li>
+                            <li>Spring Security</li>
+                            <li>OOP &amp; SOLID</li>
+                            <li>Design patterns</li>
+                            <li>Concurrency</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row" data-reveal>
+                        <span class="stack-idx">02</span>
+                        <h3>Microservices &amp; APIs</h3>
+                        <ul class="stack-items">
+                            <li class="is-key">REST APIs</li>
+                            <li>OpenAPI</li>
+                            <li class="is-key">Spring Cloud</li>
+                            <li>Eureka</li>
+                            <li>OpenFeign</li>
+                            <li>Config</li>
+                            <li>Gateway</li>
+                            <li>Resilience4J</li>
+                            <li class="is-key">Kafka</li>
+                            <li class="is-key">Redis</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row" data-reveal>
+                        <span class="stack-idx">03</span>
+                        <h3>Cloud &amp; delivery</h3>
+                        <ul class="stack-items">
+                            <li class="is-key">GCP Cloud Run</li>
+                            <li>Cloud Run functions</li>
+                            <li>Artifact Registry</li>
+                            <li>Load Balancing</li>
+                            <li>Memorystore</li>
+                            <li>CI/CD</li>
+                            <li class="is-key">Docker</li>
+                            <li class="is-key">Kubernetes (GKE)</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row" data-reveal>
+                        <span class="stack-idx">04</span>
+                        <h3>Databases</h3>
+                        <ul class="stack-items">
+                            <li class="is-key">PostgreSQL</li>
+                            <li>PostGIS</li>
+                            <li>MySQL</li>
+                            <li>MongoDB</li>
+                            <li>Neo4j</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row" data-reveal>
+                        <span class="stack-idx">05</span>
+                        <h3>AI engineering</h3>
+                        <ul class="stack-items">
+                            <li class="is-key">LangGraph</li>
+                            <li>LangChain</li>
+                            <li>LangSmith</li>
+                            <li>LLM summarization</li>
+                            <li>Resume analysis</li>
+                        </ul>
+                    </div>
+                    <div class="stack-row" data-reveal>
+                        <span class="stack-idx">06</span>
+                        <h3>Testing &amp; fundamentals</h3>
+                        <ul class="stack-items">
+                            <li>JUnit</li>
+                            <li>Mockito</li>
+                            <li>Data structures &amp; algorithms</li>
+                            <li>System design</li>
+                            <li>Distributed systems</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Certificates -->
+                <div class="certs" id="certificates">
+                    <div class="certs-intro" data-reveal>
+                        <h3>Certifications</h3>
+                        <p>Coding Shuttle's Spring Boot track, from fundamentals to expert. Select a certificate to
+                            open the PDF.</p>
+                    </div>
+                    <div class="certs-featured" data-reveal>
+                        <a class="cert-card" href="./Certificates/springBoot1to100.pdf" target="_blank"
+                            rel="noopener">
+                            <span class="paper"><img src="./images/certs/spring-boot-1-to-100.jpg" width="793"
+                                    height="529" loading="lazy"
+                                    alt="Coding Shuttle certificate of completion: Spring Boot 1 To 100, Expert"></span>
+                            <span class="cert-meta"><small>Coding Shuttle · Dec 2024</small><strong>Spring Boot 1 to 100
+                                    <span class="cert-level">Expert</span></strong></span>
+                        </a>
+                        <a class="cert-card" href="./Certificates/springBoot0to1.pdf" target="_blank" rel="noopener">
+                            <span class="paper"><img src="./images/certs/spring-boot-0-to-1.jpg" width="793"
+                                    height="529" loading="lazy"
+                                    alt="Coding Shuttle certificate of completion: Spring Boot 0 To 1, Fundamentals"></span>
+                            <span class="cert-meta"><small>Coding Shuttle · Sep 2024</small><strong>Spring Boot 0 to 1
+                                    <span class="cert-level">Fundamentals</span></strong></span>
+                        </a>
+                    </div>
+
+                    <div class="certs-more" data-reveal>
+                        <div class="certs-more-head">
+                            <p>Other certificates</p>
+                            <div class="strip-nav">
+                                <button type="button" class="strip-btn" data-strip="-1"
+                                    aria-label="Scroll certificates left">←</button>
+                                <button type="button" class="strip-btn" data-strip="1"
+                                    aria-label="Scroll certificates right">→</button>
+                            </div>
+                        </div>
+                        <div class="cert-strip" data-strip-track>
+                            <a class="cert-mini"
+                                href="./Certificates/HRC40902W_Subham%20Das_Internship%20Certificate.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/highradius.jpg" loading="lazy" alt=""
+                                        width="640" height="452"></span>
+                                <span class="cert-mini-t">HighRadius internship</span>
+                                <small>Product &amp; Engineering · 2022</small>
+                            </a>
+                            <a class="cert-mini" href="./Certificates/Certificate%20of%20Completion_%20Subham%20das.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/entrepreneurship-network.jpg"
+                                        loading="lazy" alt="" width="640" height="496"></span>
+                                <span class="cert-mini-t">The Entrepreneurship Network</span>
+                                <small>Android development · 2021</small>
+                            </a>
+                            <a class="cert-mini" href="./Certificates/React-Redux-Certification.pdf" target="_blank"
+                                rel="noopener">
+                                <span class="thumb"><img src="./images/certs/react-redux.jpg" loading="lazy" alt=""
+                                        width="640" height="495"></span>
+                                <span class="cert-mini-t">React &amp; Redux</span>
+                                <small>KG Coding</small>
+                            </a>
+                            <a class="cert-mini"
+                                href="./Certificates/Android%20Study%20Jams%20certificate-subham%20das.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/android-study-jams.jpg" loading="lazy"
+                                        alt="" width="640" height="495"></span>
+                                <span class="cert-mini-t">Android Study Jams</span>
+                                <small>GDSC ITER · 2021</small>
+                            </a>
+                            <a class="cert-mini"
+                                href="./Certificates/Blockchain%20Training%20-%20Certificate%20of%20Completion.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/blockchain-training.jpg" loading="lazy"
+                                        alt="" width="640" height="474"></span>
+                                <span class="cert-mini-t">Blockchain training</span>
+                                <small>Internshala · 2023</small>
+                            </a>
+                            <a class="cert-mini"
+                                href="./Certificates/Internship%20%26%20Job%20Preparation%20Training%20-%20Certificate%20of%20Completion.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/job-prep-training.jpg" loading="lazy"
+                                        alt="" width="640" height="473"></span>
+                                <span class="cert-mini-t">Internship &amp; job preparation</span>
+                                <small>Training · 2023</small>
+                            </a>
+                            <a class="cert-mini" href="./Certificates/Subham%20Exp%20Internship%20TAOS.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/taos.jpg" loading="lazy" alt=""
+                                        width="640" height="452"></span>
+                                <span class="cert-mini-t">The Affordable Organic Store</span>
+                                <small>Internship letter · 2023</small>
+                            </a>
+                            <a class="cert-mini" href="./Certificates/SOAWAL-30%20certificates-Subham.pdf"
+                                target="_blank" rel="noopener">
+                                <span class="thumb"><img src="./images/certs/soa-lecture.jpg" loading="lazy" alt=""
+                                        width="640" height="442"></span>
+                                <span class="cert-mini-t">SOA weekly academic lectures</span>
+                                <small>SOA University</small>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== 05 CONTACT ============================== -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <p class="eyebrow" data-reveal><span>05</span>Contact</p>
+                <h2 class="contact-title" id="contact-title" data-reveal>Get in touch.</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-info" data-reveal>
+                        <p class="contact-lede">For opportunities, collaborations or questions about my work, email
+                            is the quickest way to reach me.</p>
+                        <div class="contact-email-row">
+                            <a class="contact-email" href="mailto:subham.das.81670@gmail.com">subham.das.81670@gmail.com</a>
+                            <button type="button" class="copy-btn" data-copy="subham.das.81670@gmail.com">Copy</button>
+                        </div>
+                        <dl class="facts facts--compact">
+                            <div>
+                                <dt>Phone</dt>
+                                <dd><a class="ulink" href="tel:+918167032207">+91 81670 32207</a></dd>
+                            </div>
+                            <div>
+                                <dt>Local time</dt>
+                                <dd>Kolkata, <span data-clock-short>--:--</span> IST</dd>
+                            </div>
+                        </dl>
+                        <ul class="socials">
+                            <li><a href="https://github.com/Subhamdas12" target="_blank" rel="noopener">GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/subham-das-a46978266/" target="_blank"
+                                    rel="noopener">LinkedIn</a></li>
+                            <li><a href="https://www.youtube.com/channel/UCN13-8LHlEDe1Chn53ltk9g" target="_blank"
+                                    rel="noopener">YouTube</a></li>
+                            <li><a href="https://leetcode.com/user3609Oh/" target="_blank" rel="noopener">LeetCode</a>
+                            </li>
+                            <li><a href="https://auth.geeksforgeeks.org/user/subhamdam38m" target="_blank"
+                                    rel="noopener">GeeksforGeeks</a></li>
+                            <li><a href="https://www.instagram.com/thesubhamdas/" target="_blank"
+                                    rel="noopener">Instagram</a></li>
+                        </ul>
+                    </div>
+
+                    <form class="contact-form" action="https://formsubmit.co/0d0b04ca96c0cb712d39e7def9434254"
+                        method="POST" data-reveal>
+                        <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off"
+                            aria-hidden="true">
+                        <div class="form-row">
+                            <div class="field">
+                                <input type="text" name="Name" id="f-name" placeholder=" " autocomplete="name"
+                                    required>
+                                <label for="f-name">Your name</label>
+                            </div>
+                            <div class="field">
+                                <input type="email" name="Email" id="f-email" placeholder=" " autocomplete="email"
+                                    required>
+                                <label for="f-email">Email</label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <input type="text" name="Subject" id="f-subject" placeholder=" ">
+                            <label for="f-subject">Subject</label>
+                        </div>
+                        <div class="field">
+                            <textarea name="Message" id="f-message" rows="5" placeholder=" " required></textarea>
+                            <label for="f-message">Message</label>
+                        </div>
+                        <div class="form-foot">
+                            <p>Sent directly to my inbox.</p>
+                            <button class="btn btn--big" type="submit">Send message <span class="arrow"
+                                    aria-hidden="true">→</span></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>© <span data-year>2026</span> Subham Das</p>
+            <p class="footer-mid">Java Back-End Engineer · Kolkata, India</p>
+            <a class="to-top" href="#top">Back to top ↑</a>
         </div>
-        <h4>Theme Colors</h4>
-        <div class="colors">
-            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
-        </div>
-    </div>
-    <!-- style switcher end -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"
-        referrerpolicy="no-referrer"></script>
-    <script src="./JS/script.js"></script>
-    <script src="./JS/style-switcher.js"></script>
+    </footer>
+
+    <div class="preview" aria-hidden="true"><img alt=""></div>
+
+    <script src="./JS/script.js" defer></script>
 </body>
 
 </html>
